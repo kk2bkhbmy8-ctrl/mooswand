@@ -3,5 +3,5 @@
 k=k||alt;if(!k)return m('Diese Seite ist privat','Öffne sie über den vollständigen Link, den du bekommen hast.');
 let r;try{r=await fetch('app.bin',{cache:'no-cache'});if(!r.ok)throw 0;r=new Uint8Array(await r.arrayBuffer())}catch(e){return m('Keine Verbindung','Prüf dein Internet und lade die Seite neu.')}
 let t;try{const b=Uint8Array.from(atob(k.replace(/-/g,'+').replace(/_/g,'/')+'=='),x=>x.charCodeAt(0)),s=await crypto.subtle.importKey('raw',b,'AES-GCM',false,['decrypt']);t=new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:r.slice(0,12)},s,r.slice(12)))}catch(e){try{localStorage.removeItem('moosschluessel')}catch(x){}return m('Der Link passt nicht','Er ist unvollständig oder nicht mehr gültig. Lass ihn dir noch mal schicken.')}
-try{localStorage.setItem('moosschluessel',k)}catch(e){}window.MWK=k;document.open();document.write(t);document.close()})()
+try{localStorage.setItem('moosschluessel',k)}catch(e){}window.MWK=k;window.NEU=1;document.open();document.write(t);document.close()})()
 </script></body></html>
