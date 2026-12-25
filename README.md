@@ -15,4 +15,4 @@ Artikelfotos in den Ordnern `foto` und `frage`: Amazon.com, Datensatz Amazon Ber
 
 Moos, Islandmoos und Efeu in `echt/` sind aus Fotos von Wikimedia Commons zusammengesetzt und bearbeitet: Hypnum cupressiforme von Michel Langeveld (CC BY-SA 4.0), Cladonia stellaris von Gilbert Bochenek (CC BY 3.0), Randi Hausken (CC BY-SA 2.0) und Owen VanAntwerpen (CC BY-SA 4.0), Efeublätter von Krzysztof Golik (CC BY-SA 4.0) und Dominicus Johannes Bergsma (CC BY-SA 3.0). Die daraus gebauten Bilder stehen unter CC BY-SA 4.0. Rinde und Holz stammen von Poly Haven (CC0).
 
-Schriften: Inter, Barlow, Pacifico und DM Serif Display, jeweils SIL Open Font License. Schriftzüge werden mit opentype.js (MIT) und earcut (ISC) berechnet.
+Schriften: Inter, Hanken Grotesk, Barlow, Pacifico und DM Serif Display, jeweils SIL Open Font License. Schriftzüge werden mit opentype.js (MIT) und earcut (ISC) berechnet.
